@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <title>tours and travels</title>
+
+  <style>
+    .payment-method {
+      background-color: white;
+      padding: 20px;
+      border: 0px;
+
+    }
+
+    form {
+      display: d-flex;
+      flex-direction: column;
+      align-items: left;
+    }
+
+    label {
+      margin-bottom: 10px;
+    }
+
+    select {
+      padding: 10px;
+      border: 5px solid white;
+      border-radius: 5px;
+      box-shadow: 0 0 10px black;
+    }
+
+    button {
+      background-color: #337ab7;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+
+    }
+
+    button:hover {
+      background-color: orange;
+    }
+
+    .maintext button {
+      width: 100px;
+      height: 50px;
+      border: 2px solid orange;
+      background-color: transparent;
+      font-size: 18px;
+      margin-top: 20px;
+      color: white;
+    }
+
+    .maintext button:hover {
+      font-size: 20px;
+      background-color: orange;
+    }
+
+    body {
+      background-color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <div class="payment-method">
+    <h2>Payment Method</h2>
+    <form>
+      <label for="card-type" required>Card Type:</label>
+
+      <select id="card-type">
+        <br><br>
+        <option>Visa</option>
+        <option>mastercard</option>
+        <br><br>
+      </select>
+      <br>
+      <br>
+      <label for="card-number">Card Number:</label>
+      <input type="text" id="card-number" placeholder="XXXX-XXXX-XXXX-XXXX" required><br><br>
+      <label for="exp-month" required>Expiration Month:</label>
+      <select id="exp-month">
+        <option>January</option>
+        <option>February</option>
+        <option>March</option>
+        <option>April</option>
+        <option>May</option>
+        <option>June</option>
+        <option>July</option>
+        <option>August</option>
+        <option>September</option>
+        <option>October</option>
+        <option>November</option>
+        <option>December</option>
+        </br>
+
+        <!-- ... -->
+      </select>
+      <br><br>
+      <label for="exp-year">Expiration Year:</label>
+      <select id="exp-year">
+        <br>
+        <option>2023</option>
+        <option>2024</option>
+        <option>2025</option>
+        <option>2026</option>
+        <option>2027</option>
+        <br>
+      </select>
+      <br>
+      <br>
+      <label for="cvv">CVV:</label>
+      <input type="text" id="cvv" placeholder="XXX" required>
+      <button type="submit">Pay Now</button>
+    </form>
+  </div>
+
+  <div class="maintext">
+    <button><a href="home.html"><b>
+          <center>Back</center>
+        </b></a></button>
+  </div>
+  <div class="maintext">
+    <button><a href="Services.html"><b>
+          <center>Continue</center>
+        </b></a></button>
+  </div>
+  </br>
+  </div>
+</body>
